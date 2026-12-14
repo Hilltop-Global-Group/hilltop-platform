@@ -4,7 +4,7 @@ import InternshipCTA from '@/components/internships/InternshipCTA';
 
 export const metadata = {
   title: 'Past Internship Programs | Hilltop Global Group',
-  description: 'Browse completed Hilltop internship programs in Ghana and Rwanda. See the organizations and industries our participants have worked with.',
+  description: 'Browse completed Hilltop internship programs across Africa. See the organizations and industries our participants have worked with.',
 };
 
 export default function PastInternshipsPage() {

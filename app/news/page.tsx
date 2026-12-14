@@ -4,12 +4,12 @@ import NewsletterSignup from '@/components/news/NewsletterSignup';
 
 export const metadata = {
   title: 'News and Stories | Hilltop Global Group | Education Abroad in Africa',
-  description: 'Program announcements, student stories, and insights from Hilltop\'s education abroad and internship programs across Ghana, Rwanda, and Kenya.',
+  description: 'Program announcements, student stories, and insights from Hilltop\'s education abroad and internship programs across Africa.',
 };
 
 async function getPosts() {
   try {
-    const apiUrl = `${process.env.NEXT_PUBLIC_WORDPRESS_API_URL}/posts?_embed&per_page=12&orderby=date&order=desc`;
+    const apiUrl = `${process.env.NEXT_PUBLIC_WORDPRESS_API_URL}/posts?_embed&per_page=24&orderby=date&order=desc`;
     console.log('Fetching posts from:', apiUrl);
     
     const res = await fetch(apiUrl, { 

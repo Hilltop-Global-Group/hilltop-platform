@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Spring Programs | Hilltop Global Group',
     description:
-      'Short Hilltop programs running over the spring break window, built around a single question and a place that answers it.',
+      'Short Hilltop programs running over the spring break window, custom curated based on faculty requirements and expected outcomes.',
     url: `${SITE_URL}${PATH}`,
     type: 'website',
   },

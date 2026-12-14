@@ -4,11 +4,10 @@ import { motion } from 'framer-motion';
 
 const universities = [
   { name: 'Georgetown University', location: 'Washington, DC' },
-  { name: 'American University', location: 'Washington, DC' },
-  { name: 'African Leadership University', location: 'Kigali, Rwanda' },
-  { name: 'University of Ghana', location: 'Accra, Ghana' },
-  { name: 'KNUST', location: 'Kumasi, Ghana' },
-  { name: 'And More', location: '' },
+  { name: 'University of Connecticut (UConn)', location: 'Storrs, CT' },
+  { name: 'New York University (NYU)', location: 'New York, NY' },
+  { name: 'University of Maryland', location: 'College Park, MD' },
+  { name: '...and more', location: '' },
 ];
 
 export default function UniversityPartners() {

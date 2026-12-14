@@ -21,8 +21,8 @@ export default function InternshipCurrentCTABanner({ variant = 'top' }: Props) {
             </p>
             <p className="font-serif font-bold text-black text-lg leading-snug">
               {featuredClosed
-                ? 'Summer 2026 Ghana and Rwanda internship applications are closed. Program pages still have full details.'
-                : 'Summer 2026 internship programs across Ghana and Rwanda are now open.'}
+                ? 'Summer 2026 internship applications are closed. Program pages still have full details.'
+                : 'Summer 2026 internship programs across Africa are now open.'}
             </p>
           </div>
           <Link

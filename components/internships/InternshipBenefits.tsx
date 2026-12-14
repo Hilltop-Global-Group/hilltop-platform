@@ -18,14 +18,14 @@ const benefits = [
     title: 'Contribute to assignments with professional weight.',
     description:
       'Every placement is built around a defined scope of work with your host organization. You contribute alongside their teams, document what you do, and leave with evidence of the experience that holds up in a professional setting.',
-    image: '/images/real-work.jpg',
+    image: '/images/professional-weight.jpeg',
   },
   {
     icon: Globe,
     title: 'Work inside Africa\'s fastest-growing sectors.',
     description:
       'Placements span fintech, agritech, healthtech, creative industries, social enterprise, and more, across organizations vetted by Hilltop\'s on-ground teams.',
-    image: '/images/innovation-center.jpg',
+    image: '/images/growing-sectors.jpg',
   },
   {
     icon: TrendingUp,

@@ -14,7 +14,7 @@ const includes = [
   {
     title: 'History, Heritage, and Contemporary Culture',
     description: 'Guided engagement with historical landmarks, living traditions, and the creative economies shaping each destination today.',
-    image: '/images/osu-castle.JPG',
+    image: '/images/history.jpg',
     accent: '#F4A261',
   },
   {
@@ -26,7 +26,7 @@ const includes = [
   {
     title: 'Independent Exploration',
     description: 'Weekends to engage with national parks, heritage sites, local markets, and the everyday rhythms of your host city on your own terms.',
-    image: '/images/kakum.jpg',
+    image: '/images/independent-exploration.jpeg',
     accent: '#F4A261',
   },
 ];

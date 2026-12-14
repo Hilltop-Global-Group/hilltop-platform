@@ -45,7 +45,7 @@ const navItems: NavItem[] = [
     name: 'Internships',
     children: [
       { name: 'About Our Internships', href: '/internships/about', description: 'How our programs work, industries, and FAQs' },
-      { name: 'Current Internships', href: '/internships/current', description: 'Open programs in Ghana and Rwanda' },
+      { name: 'Current Internships', href: '/internships/current', description: 'Open programs across Africa' },
       { name: 'Past Internships', href: '/internships/past', description: 'Completed placements and alumni programs' },
     ],
   },

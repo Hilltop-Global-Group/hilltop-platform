@@ -83,11 +83,13 @@ export default function AfricanResidency() {
 
         {/* Parallax Banner */}
         <FadeIn delay={0.3}>
-          <div className="relative h-72 overflow-hidden">
+          <div className="relative h-80 md:h-72 overflow-hidden">
             <div
               className="absolute inset-0 bg-cover bg-center"
               style={{
-                backgroundImage: `url('/images/intern.JPG')`
+                backgroundImage: `url('/images/portfolio.JPEG')`,
+                // The group sits in the middle band of this photo; anchor there so heads are never cropped
+                backgroundPosition: 'center 58%',
               }}
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#080f1c]/80 via-[#080f1c]/60 to-[#080f1c]/40 flex items-center px-10 md:px-16">

@@ -50,7 +50,7 @@ export default function AboutCTA() {
             viewport={{ once: true }}
             transition={{ duration: 0.55, delay: 0.2 }}
           >
-            Whether you are a university exploring Africa for the first time or a student ready to step off campus and onto the continent, we are ready when you are.
+            Whether you are a university exploring Africa for the first time, a college building technical and vocational training partnerships, or a student ready to step off campus and onto the continent, we are ready when you are.
           </motion.p>
 
           <motion.div
@@ -74,6 +74,13 @@ export default function AboutCTA() {
             >
               View Education Abroad Programs
               <ArrowCTA color="#F4A261" />
+            </Link>
+            <Link
+              href="/tvet"
+              className="group inline-flex items-center gap-3 font-sans font-semibold text-sm uppercase tracking-[0.15em] text-white border-b border-white/40 pb-1 hover:border-white transition-colors duration-200"
+            >
+              Explore TVET
+              <ArrowCTA />
             </Link>
           </motion.div>
         </div>

@@ -14,7 +14,6 @@ const universities = [
   'Fisk University',
   'University of Maryland (UMD)',
   'Wake Forest University',
-  'TNCIS Colleges',
   'Kirkwood Community College',
   'And More',
 ];
@@ -53,7 +52,7 @@ export default function Partners() {
           <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-gray-200 text-center">
             {[
               { value: '7+',       label: 'African Countries' },
-              { value: 'Ghana & Rwanda', label: 'Active Internship Destinations' },
+              { value: 'Across Africa', label: 'Internship Destinations' },
               { value: '50+',      label: 'Host Organizations' },
             ].map((s, i) => (
               <div key={i} className="px-4 sm:px-8 py-4 sm:py-0">

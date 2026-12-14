@@ -141,13 +141,13 @@ export default function NewsGrid({ posts, categories }: NewsGridProps) {
                   transition={{ delay: idx * 0.07, duration: 0.5 }}
                 >
                   {/* Image */}
-                  <div className="relative h-52 overflow-hidden bg-gray-100 mb-5 flex-shrink-0">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-gray-100 mb-5 flex-shrink-0">
                     {featuredImage ? (
                       <Image
                         src={featuredImage}
                         alt={post.title.rendered}
                         fill
-                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                        className="object-cover object-[center_25%] transition-transform duration-700 group-hover:scale-105"
                       />
                     ) : (
                       <div

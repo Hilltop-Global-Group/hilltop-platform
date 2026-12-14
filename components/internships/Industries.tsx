@@ -3,41 +3,15 @@
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import FadeIn from '../FadeIn';
-import { KenteDivider, ArrowCTA, GhanaMap, RwandaMap } from '../shared/HilltopBrand';
+import { KenteDivider, ArrowCTA } from '../shared/HilltopBrand';
 
-const destinations = [
-  {
-    country: 'Ghana',
-    city: 'Accra',
-    href: '/internships/current',
-    image: '/images/kente-market.jpg',
-    accent: '#1D3160',
-    MapComponent: GhanaMap,
-    description: "Accra is West Africa's entrepreneurial heartbeat: a hub for fintech innovation, agribusiness transformation, and creative industries, backed by one of the continent's strongest democratic institutions and a rapidly digitalizing economy.",
-    industries: [
-      'Technology & Data',
-      'Finance & Investment',
-      'Agribusiness & Food Systems',
-      'Health & Social Impact',
-      'Creative & Marketing',
-    ],
-  },
-  {
-    country: 'Rwanda',
-    city: 'Kigali',
-    href: '/internships/current',
-    image: '/images/kcc-scaled.webp',
-    accent: '#F4A261',
-    MapComponent: RwandaMap,
-    description: "Kigali is a global benchmark for governance innovation and rapid economic transformation. Students are paired with African Leadership University peers and placed across fintech, agritech, healthtech, and social innovation organizations.",
-    industries: [
-      'Fintech & Digital Platforms',
-      'Agritech & Value Chains',
-      'Healthtech',
-      'Education & Social Innovation',
-      'Creative & Cultural',
-    ],
-  },
+const industries = [
+  'Technology & Data',
+  'Finance & Fintech',
+  'Agribusiness & Agritech',
+  'Health & Healthtech',
+  'Creative & Marketing',
+  'Education & Social Innovation',
 ];
 
 export default function Industries() {
@@ -94,80 +68,52 @@ export default function Industries() {
           <div className="border-t border-gray-200 mt-8 mb-12" />
         </FadeIn>
 
-        {/* Destination cards . GlobalGlimpse "Explore Our Destinations" style */}
-        <div className="grid md:grid-cols-2 gap-8">
-          {destinations.map((dest, idx) => (
-            <FadeIn key={idx} delay={idx * 0.12}>
-              <div className="group border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow duration-300 flex flex-col h-full">
-
-                {/* Country photo */}
-                <div className="relative h-56 overflow-hidden flex-shrink-0">
-                  <motion.div
-                    className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
-                    style={{ backgroundImage: `url('${dest.image}')` }}
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#080f1c]/80 via-[#080f1c]/30 to-transparent" />
-
-                  {/* Country name overlay */}
-                  <div className="absolute bottom-0 left-0 right-0 p-6 flex items-end justify-between">
-                    <div>
-                      <p
-                        className="font-sans text-xs font-bold uppercase tracking-[0.2em] mb-1"
-                        style={{ color: dest.accent === '#1D3160' ? '#F4A261' : '#ffffff' }}
-                      >
-                        {dest.city}
-                      </p>
-                      <h3 className="font-serif font-extrabold text-white" style={{ fontSize: '2rem' }}>
-                        {dest.country}
-                      </h3>
-                    </div>
-
-                    {/* Country map . from gh-03.png / rw.png */}
-                    <div className="opacity-80 flex-shrink-0">
-                      <dest.MapComponent width={56} height={56} fillOpacity={0.9} />
-                    </div>
-                  </div>
-                </div>
-
-                {/* Text content */}
-                <div className="p-7 flex-1 flex flex-col bg-white">
-                  <p className="font-sans text-gray-600 text-sm leading-relaxed mb-5">
-                    {dest.description}
-                  </p>
-
-                  <p className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-gray-400 mb-3">
-                    Key Industries
-                  </p>
-                  <div className="flex flex-wrap gap-2 mb-6 flex-1">
-                    {dest.industries.map((industry: string, i: number) => (
-                      <span
-                        key={i}
-                        className="px-3 py-1.5 text-xs font-semibold border"
-                        style={{
-                          borderColor: `${dest.accent}50`,
-                          color: dest.accent,
-                          backgroundColor: `${dest.accent}08`,
-                        }}
-                      >
-                        {industry}
-                      </span>
-                    ))}
-                  </div>
-
-                  <Link
-                    href={dest.href}
-                    className="group/link inline-flex items-center gap-3 font-sans font-semibold text-sm uppercase tracking-[0.15em] border-b pb-1 transition-colors duration-200 self-start mt-auto"
-                    style={{ color: dest.accent, borderColor: `${dest.accent}60` }}
+        {/* Current internships card */}
+        <FadeIn>
+          <div className="group grid md:grid-cols-2 border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow duration-300">
+            <div className="relative min-h-[320px] md:min-h-[420px] overflow-hidden">
+              <motion.div
+                className="absolute inset-0 bg-cover transition-transform duration-700 group-hover:scale-105"
+                // Photo is a tall portrait; anchor on the row of faces so nobody is cropped out
+                style={{ backgroundImage: "url('/images/Ghana-photo.jpg')", backgroundPosition: 'center 64%' }}
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#080f1c]/60 via-transparent to-transparent" />
+            </div>
+            <div className="p-8 sm:p-10 flex flex-col bg-white">
+              <p className="font-sans text-xs font-bold uppercase tracking-[0.2em] mb-3" style={{ color: '#F4A261' }}>
+                Across Africa
+              </p>
+              <h3 className="font-serif font-extrabold mb-4" style={{ color: '#1D3160', fontSize: 'clamp(1.6rem, 3vw, 2.2rem)' }}>
+                See Current Internships
+              </h3>
+              <p className="font-sans text-gray-600 text-sm leading-relaxed mb-6">
+                Browse the internship programs that are open now, with dates, host organizations, costs, and how to apply.
+              </p>
+              <p className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-gray-400 mb-3">
+                Key Industries
+              </p>
+              <div className="flex flex-wrap gap-2 mb-8 flex-1 content-start">
+                {industries.map((industry) => (
+                  <span
+                    key={industry}
+                    className="px-3 py-1.5 text-xs font-semibold border"
+                    style={{ borderColor: '#1D316050', color: '#1D3160', backgroundColor: '#1D316008' }}
                   >
-                    View {dest.country} Program
-                    <ArrowCTA color={dest.accent} />
-                  </Link>
-                </div>
-
+                    {industry}
+                  </span>
+                ))}
               </div>
-            </FadeIn>
-          ))}
-        </div>
+              <Link
+                href="/internships/current"
+                className="inline-flex items-center gap-3 self-start px-8 py-3.5 font-sans font-semibold text-sm uppercase tracking-[0.15em] text-white transition-opacity duration-200 hover:opacity-80"
+                style={{ backgroundColor: '#1D3160' }}
+              >
+                View Current Internships
+                <ArrowCTA color="#ffffff" />
+              </Link>
+            </div>
+          </div>
+        </FadeIn>
 
       </div>
     </section>

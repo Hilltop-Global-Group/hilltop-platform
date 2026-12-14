@@ -73,6 +73,17 @@ export const focalCountries: FocalCountry[] = [
     active: false,
   },
   {
+    code: 'SN',
+    slug: 'senegal',
+    name: 'Senegal',
+    region: 'West Africa',
+    tagline: 'Gateway to Francophone West Africa',
+    description:
+      "A stable, culturally rich democracy on West Africa's Atlantic coast. Senegal offers education abroad and faculty-led programs rooted in Dakar's arts, history, and entrepreneurial energy, supported by Hilltop's in-country team.",
+    highlights: ['Faculty-Led Programs', 'Cultural Immersion', 'Business Immersions'],
+    active: false,
+  },
+  {
     code: 'ZA',
     slug: 'south-africa',
     name: 'South Africa',

@@ -7,7 +7,7 @@ import { KenteDivider } from '../shared/HilltopBrand';
 const faqs = [
   {
     question: 'What sectors can I work in?',
-    answer: 'Placements span fintech, agritech, healthtech, creative industries, technology, finance, and NGOs. See the Industries section above for full details on available sectors in Ghana and Rwanda.',
+    answer: 'Placements span fintech, agritech, healthtech, creative industries, technology, finance, and NGOs. See the Industries section above for full details on available sectors across Africa.',
   },
   {
     question: 'Is the internship paid?',
@@ -30,8 +30,8 @@ const faqs = [
     answer: 'Visa requirements depend on your nationality. Hilltop provides detailed guidance on the visa process after acceptance, including timelines and application support.',
   },
   {
-    question: 'Can I apply for both Ghana and Rwanda?',
-    answer: 'Yes . you may apply to both programs. Placements are competitive and based on merit, fit, and stated preferences. Early application is recommended as cohort spaces fill on a first-come, first-served basis.',
+    question: 'Can I apply to more than one program?',
+    answer: 'Yes, you may apply to more than one program. Placements are competitive and based on merit, fit, and stated preferences. Early application is recommended as cohort spaces fill on a first-come, first-served basis.',
   },
   {
     question: 'Is there a remote option?',

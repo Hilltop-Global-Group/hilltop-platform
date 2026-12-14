@@ -2,7 +2,8 @@ const culturalHighlights = [
   {
     title: 'Traditional Music & Dance',
     description: 'Cultural performances & heritage',
-    image: '/images/kente-market.jpg',
+    image: '/images/Ghana-photo.jpg',
+    position: 'center 64%',
   },
   {
     title: 'Accra Arts Centre',
@@ -53,7 +54,7 @@ export default function GhanaCultural() {
               <div className="relative h-64 overflow-hidden">
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-                  style={{ backgroundImage: `url('${highlight.image}')` }}
+                  style={{ backgroundImage: `url('${highlight.image}')`, backgroundPosition: ('position' in highlight && highlight.position) || 'center' }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
                 

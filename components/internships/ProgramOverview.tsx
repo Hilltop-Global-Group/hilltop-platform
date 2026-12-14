@@ -32,7 +32,7 @@ export default function ProgramOverview() {
                   <p className="text-white font-serif font-bold text-base leading-snug">
                     Structured placements. Real deliverables. Measurable outcomes.
                   </p>
-                  <p className="text-white/60 text-sm mt-1">Accra, Ghana &amp; Kigali, Rwanda</p>
+                  <p className="text-white/60 text-sm mt-1">Continental Africa</p>
                 </div>
               </div>
             </div>
@@ -55,10 +55,10 @@ export default function ProgramOverview() {
               </h2>
               <div className="space-y-4 mb-8">
                 <p className="font-sans text-gray-600 text-base leading-relaxed">
-                  Participants spend four weeks embedded in organizations across Accra, Ghana, and Kigali, Rwanda, contributing to structured, deliverable-based assignments alongside local teams. Each placement is designed to strengthen professional competencies, expand global networks, and deepen cross-cultural understanding through direct participation in Africa&apos;s professional ecosystems.
+                  Participants spend four weeks embedded in host organizations across continental Africa, contributing to structured, deliverable-based assignments alongside local teams. Each placement is designed to strengthen professional competencies, expand global networks, and deepen cross-cultural understanding through direct participation in Africa&apos;s professional ecosystems.
                 </p>
                 <p className="font-sans text-gray-600 text-base leading-relaxed">
-                  Hilltop&apos;s vetted host organizations span fintech, agribusiness, healthcare, creative industries, social enterprise, and more. In Rwanda, students are paired with peers from African Leadership University for collaborative learning. Every program includes pre-departure orientation, on-site mentorship, guided reflection sessions, and post-program impact documentation.
+                  Hilltop&apos;s vetted host organizations span fintech, agribusiness, healthcare, creative industries, social enterprise, and more. Where programs partner with local universities, students are paired with African peers for collaborative learning. Every program includes pre-departure orientation, on-site mentorship, guided reflection sessions, and post-program impact documentation.
                 </p>
               </div>
             </FadeIn>
@@ -68,7 +68,7 @@ export default function ProgramOverview() {
               <div className="grid grid-cols-3 divide-x divide-gray-200 border border-gray-100">
                 {[
                   { value: '4', unit: 'weeks', label: 'in-country' },
-                  { value: '2', unit: 'cities', label: 'Ghana & Rwanda' },
+                  { value: 'Africa', unit: '', label: 'continental reach' },
                   { value: '50+', unit: 'hosts', label: 'partner orgs' },
                 ].map((stat, i) => (
                   <div key={i} className="text-center py-5 px-2 sm:px-3">

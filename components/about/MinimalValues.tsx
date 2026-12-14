@@ -23,7 +23,7 @@ const values = [
     tagline: 'Built on Agreements, Not Promises',
     description:
       'Our partnerships are formalized in writing, not through handshake deals. Every program is designed to meet recognized international standards for education abroad, giving our university partners clear visibility into risks, outcomes, and the agreements that govern them.',
-    image: '/images/kente-market.jpg',
+    image: '/images/integrity.jpg',
     imageAlt: 'Hilltop team members collaborating with African university partners',
     accent: '#1D3160',
   },

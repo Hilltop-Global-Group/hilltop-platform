@@ -24,7 +24,7 @@ export interface SpringProgram {
 }
 
 export const springProgramsIntro =
-  'Short, faculty-friendly programs that run over the spring break window. Each one is built around a single question and a place that answers it, with Hilltop staff on the ground throughout.';
+  'Short, faculty-friendly programs that run over the spring break window. Each one is custom curated based on faculty requirements and expected outcomes.';
 
 export const springPrograms: SpringProgram[] = [
   {

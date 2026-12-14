@@ -70,7 +70,7 @@ export default function Footer() {
               Let&apos;s Build Your Next Program in Africa.
             </h2>
             <p className="font-sans text-white/55 text-base leading-relaxed mb-6">
-              Whether you are designing a first program on the continent or scaling one that already works, Hilltop is ready to build it with you. Headquartered in Washington DC, we maintain in-country teams across every destination we support in Africa: Ghana, Rwanda, Kenya, South Africa, and Namibia, with the footprint still expanding.
+              Whether you are designing a first program on the continent or scaling one that already works, Hilltop is ready to build it with you. Headquartered in Washington DC, we maintain in-country teams across every destination we support in Africa: Ghana, Rwanda, Kenya, South Africa, Namibia, and Senegal, with the footprint still expanding.
             </p>
             <div className="mb-8">
               <BookingButton

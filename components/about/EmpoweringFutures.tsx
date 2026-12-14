@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { KenteDivider, SectionBrushstroke } from '../shared/HilltopBrand';
 
@@ -25,8 +26,30 @@ export default function EmpoweringFutures() {
             viewport={{ once: true }}
             transition={{ duration: 0.55 }}
           >
-            Internship and education abroad programs matched to your academic focus, spanning fintech, public health, and agribusiness, with additional tracks built around the industries' driving opportunities on the continent.
+            Technical and vocational training (TVET), faculty development, internships, and education abroad programs matched to your institution's goals, spanning fintech, public health, and agribusiness, with additional tracks built around the industries driving opportunity on the continent.
           </motion.p>
+          <motion.div
+            className="mt-8 flex flex-wrap gap-x-8 gap-y-3"
+            initial={{ opacity: 0, y: 12 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+          >
+            <Link
+              href="/tvet"
+              className="font-sans font-semibold text-sm uppercase tracking-[0.15em] pb-1 hover:opacity-70 transition-opacity"
+              style={{ color: '#1D3160', borderBottom: '2px solid #F4A261' }}
+            >
+              Technical &amp; Vocational Training (TVET)
+            </Link>
+            <Link
+              href="/education"
+              className="font-sans font-semibold text-sm uppercase tracking-[0.15em] pb-1 hover:opacity-70 transition-opacity"
+              style={{ color: '#1D3160', borderBottom: '2px solid #1D316040' }}
+            >
+              Faculty Development
+            </Link>
+          </motion.div>
         </div>
       </div>
     </section>

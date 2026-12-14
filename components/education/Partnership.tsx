@@ -97,6 +97,7 @@ export default function Partnership() {
                     { code: 'KE', label: 'Kenya' },
                     { code: 'NA', label: 'Namibia' },
                     { code: 'ZA', label: 'South Africa' },
+                    { code: 'SN', label: 'Senegal' },
                   ].map((loc) => (
                     <Link
                       key={loc.label}

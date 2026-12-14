@@ -23,11 +23,11 @@ const services = [
     imageAlt: 'Students participating in a Hilltop education abroad program in Africa',
   },
   {
-    title: 'Faculty Development & Training',
-    subtitle: 'Educator Initiatives',
-    description: 'Tailored programs for educators to experience Africa firsthand, fostering curriculum internationalization and deeper institutional partnerships.',
-    cta: 'Learn More',
-    href: '/education',
+    title: 'Faculty Development & TVET',
+    subtitle: 'Educator & Technical Training Initiatives',
+    description: 'Tailored programs for educators to experience Africa firsthand, plus technical and vocational training (TVET) partnerships that co-design curriculum and strengthen institutions on both sides.',
+    cta: 'Explore TVET',
+    href: '/tvet',
     images: [
       '/images/faculty-dev-2.jpg',
       '/images/faculty-dev-1.jpg',
@@ -56,7 +56,7 @@ const services = [
     href: '/education',
     images: [
       '/images/hero-cultural.jpg',
-      '/images/cultural.jpg',
+      '/images/cultural-humanitarian.jpg',
       '/images/cultural1.jpg',
     ],
     imageAlt: 'Hilltop program participants engaging with a local community in Ghana',
@@ -103,7 +103,7 @@ export default function Services() {
             {/* Vertical divider . desktop only */}
             <div className="hidden md:block w-px bg-gray-200 self-stretch flex-shrink-0" />
             <p className="font-sans text-gray-500 text-base max-w-sm leading-relaxed md:pt-1 flex-shrink-0">
-              We architect learning experiences that place participants inside Africa's professional ecosystems, economic networks, and institutional frameworks.
+              We architect learning experiences, from technical and vocational training to faculty development, internships, and education abroad, that place participants inside Africa's professional ecosystems, economic networks, and institutional frameworks.
             </p>
           </div>
         </div>
@@ -115,21 +115,14 @@ export default function Services() {
               Internship Destinations
             </span>
             <div className="flex flex-wrap gap-2">
-              {[
-                { code: 'GH', label: 'Ghana' },
-                { code: 'RW', label: 'Rwanda' },
-              ].map((loc) => (
-                <Link
-                  key={loc.label}
-                  href={focalCountryDetailPath(loc.code)}
-                  className="inline-flex items-center gap-2 px-3 py-1.5 border text-sm font-sans font-medium transition-colors hover:bg-gray-50"
-                  style={{ borderColor: '#1D316025', color: '#1D3160' }}
-                >
-                  <DestinationFlag code={loc.code} label={loc.label} size="sm" />
-                  <MapPin size={12} style={{ color: '#F4A261' }} />
-                  {loc.label}
-                </Link>
-              ))}
+              <Link
+                href="/internships"
+                className="inline-flex items-center gap-2 px-3 py-1.5 border text-sm font-sans font-medium transition-colors hover:bg-gray-50"
+                style={{ borderColor: '#1D316025', color: '#1D3160' }}
+              >
+                <MapPin size={12} style={{ color: '#F4A261' }} />
+                Continental Africa
+              </Link>
             </div>
           </div>
           <div className="flex flex-wrap items-center gap-4">
@@ -144,6 +137,7 @@ export default function Services() {
                 { code: 'KE', label: 'Kenya' },
                 { code: 'NA', label: 'Namibia' },
                 { code: 'ZA', label: 'South Africa' },
+                { code: 'SN', label: 'Senegal' },
               ].map((loc) => (
                 <Link
                   key={loc.label}
